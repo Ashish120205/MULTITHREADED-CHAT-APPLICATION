@@ -40,4 +40,10 @@ Messages from any user are instantly broadcasted to all others.
 If a user disconnects or types /exit, the server notifies the remaining users.
 
 Exception handling is also robust in this project. Both client and server wrap socket operations in try-catch blocks to manage disconnections, stream errors, or connection failures gracefully. The use of multithreading ensures that neither the client nor the server hangs while waiting for messages or connections.
-This chat application is perfect for learning real-time network programming
+This chat application is perfect for learning real-time network programming.
+
+
+**OUTPUT**
+<img width="1021" height="455" alt="Image" src="https://github.com/user-attachments/assets/50f2bfa4-630a-4837-b43e-b193efe6ff01" />
+
+<img width="1640" height="595" alt="Image" src="https://github.com/user-attachments/assets/b6056cb3-71fd-4cca-afa2-b61c359ddab0" />
